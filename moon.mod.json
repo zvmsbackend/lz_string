@@ -1,0 +1,9 @@
+{
+  "name": "sennenki/lz_string",
+  "version": "0.1.0",
+  "readme": "README.mbt.md",
+  "repository": "https://github.com/zvmsbackend/lz_string",
+  "license": "Apache-2.0",
+  "keywords": ["compression", "decompression", "lz-string"],
+  "description": "Port of lz-string algorithm to MoonBit"
+}
